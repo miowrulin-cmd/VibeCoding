@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Vibe Coding：AI 協作開發應用</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", "Noto Sans TC", system-ui, sans-serif;
+      color: #17243a;
+      background: #f5f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 12% 0%, rgb(219 232 255 / 70%), transparent 34rem),
+        #f5f7fb;
+    }
+
+    .page {
+      width: min(100% - 3rem, 1080px);
+      margin: 0 auto;
+      padding: clamp(4rem, 10vw, 8rem) 0 2rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      margin: 0 0 1.15rem;
+      color: #526887;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 1.5rem;
+      height: 2px;
+      background: #4878d5;
+      content: "";
+    }
+
+    h1 {
+      max-width: 800px;
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 4.25rem);
+      font-weight: 750;
+      letter-spacing: -.045em;
+      line-height: 1.12;
+    }
+
+    .intro {
+      max-width: 600px;
+      margin: 1.25rem 0 0;
+      color: #5c6b82;
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      line-height: 1.8;
+    }
+
+    .cases {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.15rem;
+      margin-top: clamp(2.5rem, 6vw, 4rem);
+    }
+
+    .card {
+      display: flex;
+      min-height: 260px;
+      flex-direction: column;
+      padding: 1.6rem;
+      border: 1px solid #e3e9f2;
+      border-radius: 18px;
+      background: rgb(255 255 255 / 88%);
+      box-shadow: 0 12px 32px rgb(34 55 90 / 5%);
+      transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #c8d7f0;
+      box-shadow: 0 18px 38px rgb(34 55 90 / 10%);
+    }
+
+    .card-number {
+      margin: 0 0 1.6rem;
+      color: #6684b4;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: -.02em;
+    }
+
+    .card p {
+      margin: .7rem 0 1.5rem;
+      color: #66748a;
+      font-size: .96rem;
+      line-height: 1.75;
+    }
+
+    .card a {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      width: fit-content;
+      margin-top: auto;
+      color: #285db5;
+      font-size: .94rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .card a::after {
+      content: "→";
+      transition: transform .2s ease;
+    }
+
+    .card a:hover::after {
+      transform: translateX(3px);
+    }
+
+    .card a:focus-visible {
+      border-radius: 3px;
+      outline: 3px solid #93b7f5;
+      outline-offset: 4px;
+    }
+
+    footer {
+      margin-top: clamp(3rem, 7vw, 5rem);
+      padding-top: 1.25rem;
+      border-top: 1px solid #e0e6ef;
+      color: #8793a5;
+      font-size: .82rem;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: min(100% - 2rem, 560px);
+        padding-top: 4rem;
+      }
+
+      .cases {
+        grid-template-columns: 1fr;
+        gap: .85rem;
+      }
+
+      .card {
+        min-height: 0;
+        padding: 1.35rem;
+      }
+
+      .card-number {
+        margin-bottom: 1rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">AI 協作 · 實作案例</p>
+      <h1>Vibe Coding：AI 協作開發應用</h1>
+      <p class="intro">從生活情境出發，探索 AI 協作開發的可能。選擇一個案例，立即體驗。</p>
+    </header>
+
+    <section class="cases" aria-label="實作案例">
+      <article class="card">
+        <p class="card-number">案例 01</p>
+        <h2>故事配音</h2>
+        <p>聆聽同一段故事的兩種配樂，感受聲音如何營造不同的情緒與氛圍。</p>
+        <a href="./01_story/index.html">開啟案例</a>
+      </article>
+
+      <article class="card">
+        <p class="card-number">案例 02</p>
+        <h2>午餐訂購清單</h2>
+        <p>依預算與飲食需求篩選餐點，快速找到符合條件的午餐選擇。</p>
+        <a href="./02_lunch/index.html">開啟案例</a>
+      </article>
+
+      <article class="card">
+        <p class="card-number">案例 03</p>
+        <h2>活動音控</h2>
+        <p>播放迎賓音樂或掌聲音效，透過簡單的控制介面模擬活動音控。</p>
+        <a href="./03_sound/index.html">開啟案例</a>
+      </article>
+    </section>
+
+    <footer>以實作探索 AI 協作開發</footer>
+  </main>
+</body>
+</html>
