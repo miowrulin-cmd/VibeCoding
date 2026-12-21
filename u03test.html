@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+        }
+        #Myh {
+            color: green;
+            cursor: pointer;
+        }
+        * #Myh:hover {
+            color: blue;
+        } *
+    </style>
+    
+</head>
+<body>
+    <h1 id="Myh">Hello, World! <span id="YaText" hidden>YA~~</span></h1> 
+    <hr> 
+    <button id="myb">點擊我</button>
+    <p id="myp">歡迎來到我的網站！</p> 
+
+<script>
+    console.log("Hello, World!");
+  
+    //按一下滑鼠時，顯示 "YA" 文字，並在 300 毫秒後隱藏
+    document.getElementById("Myh").addEventListener("click", function () {
+        const yaText = document.getElementById("YaText");
+        yaText.hidden = false;
+        setTimeout(function () {
+            yaText.hidden = true;
+        }, 300);
+    });
+
+    //滑鼠移入 
+    document.getElementById("Myh").addEventListener("mouseenter", function () {
+        this.style;
+        this.innerHTML = "驚喜！";
+    });
+    //滑鼠移出
+    document.getElementById("Myh").addEventListener("mouseleave", function () {
+        this.innerHTML = "Hello, World!";
+    });
+
+    //建立函數
+    function showmessage() {
+        alert("你點擊了按鈕！");
+        myp.style.display = "none"; //隱藏段落
+    }
+
+    //按一下按鈕時，呼叫函數
+    //document.getElementById("myb").addEventListener("click", showmessage);
+    document.getElementById("myb").onclick = showmessage;
+
+
+
+</script>    
+</body>
+</html>
